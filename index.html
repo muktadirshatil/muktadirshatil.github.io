@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111827">
+<title>Muktadir Shatil | Social Links</title>
+<style>
+:root{--bg:#0b1020;--panel:#151d32;--muted:#aab4c8;--text:#f7f8fc;--accent:#e8b84c}*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:42px 18px;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% 0%,#263653 0%,#111a2e 38%,var(--bg) 76%)}.wrap{width:min(100%,680px);margin:auto}header{text-align:center;margin:10px auto 30px}.avatar{width:88px;height:88px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;color:#151b2b;background:linear-gradient(135deg,#f6d98c,#d99a31);font-size:29px;font-weight:800}h1{margin:0;font-size:clamp(28px,6vw,38px)}.sub{color:var(--muted)}.rule{width:54px;height:3px;border-radius:3px;background:var(--accent);margin:20px auto}.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.link{min-height:82px;display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid #ffffff16;border-radius:18px;color:var(--text);text-decoration:none;background:linear-gradient(145deg,#1b2740,#121a2c)}.icon{width:43px;height:43px;flex:0 0 43px;border-radius:13px;display:grid;place-items:center;background:#ffffff12;font-size:23px}.label{font-weight:650}.handle{display:block;color:var(--muted);font-size:11px;margin-top:4px;overflow-wrap:anywhere}.contact{margin-top:22px;padding:18px;border:1px solid #ffffff16;border-radius:18px;background:var(--panel)}.contact a{display:block;padding:7px 0;color:var(--text);text-decoration:none}footer{text-align:center;color:#8792a8;font-size:11px;margin:24px 0}@media(max-width:460px){.links{grid-template-columns:1fr}}
+</style></head><body><main class="wrap"><header><div class="avatar">MS</div><h1>Muktadir Shatil</h1><p class="sub">Artist · Connect with me</p><div class="rule"></div></header><section class="links" id="links"></section><section class="contact"><b style="color:#e9c46c">Contact</b><a href="tel:+8801716475948">☎ Mobile: +880 1716-475948</a><a href="https://wa.me/8801716475948" target="_blank" rel="noopener">◉ WhatsApp: +880 1716-475948</a></section><footer>Thanks for visiting · Muktadir Shatil</footer></main>
+<script>
+// UPDATE YOUR LINKS HERE. Change URLs below whenever you need to update your social accounts.
+const socialLinks=[
+{name:'YouTube',handle:'@muktadirshatil',url:'https://youtube.com/@muktadirshatil?si=r3xtgAU0iPt3NTbu',icon:'▶'},
+{name:'Facebook',handle:'Facebook profile 1',url:'https://www.facebook.com/share/14wkRcBjyRW/?mibextid=wwXIfr',icon:'f'},
+{name:'Facebook',handle:'Facebook profile 2',url:'https://www.facebook.com/share/1GuqYqySn3/?mibextid=wwXIfr',icon:'f'},
+{name:'TikTok',handle:'@muktadir.shatil',url:'https://www.tiktok.com/@muktadir.shatil?_r=1&_t=ZS-9BrQBaur7ht',icon:'♪'},
+{name:'X',handle:'@muktadirsh39235',url:'https://x.com/muktadirsh39235?s=11&t=T16ZjkxoQncKenWWj-CBoA',icon:'𝕏'},
+{name:'Instagram',handle:'@muktadir_shatil',url:'https://www.instagram.com/muktadir_shatil?jplx=eWxzeWx5Ym94Zno3&utm_source=qr',icon:'◎'},
+{name:'Threads',handle:'@muktadir_shatil',url:'https://www.threads.com/@muktadir_shatil?igshid=NTc4MTIwNjQ2YQ==',icon:'＠'},
+{name:'Snapchat',handle:'Add me on Snapchat',url:'https://snapchat.com/t/FD9OGz2V',icon:'👻'}
+];
+const root=document.getElementById('links');socialLinks.forEach(item=>{const a=document.createElement('a');a.className='link';a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';const icon=document.createElement('span');icon.className='icon';icon.textContent=item.icon;const text=document.createElement('span');const label=document.createElement('span');label.className='label';label.textContent=item.name;const handle=document.createElement('span');handle.className='handle';handle.textContent=item.handle;text.append(label,handle);a.append(icon,text);root.append(a)});
+</script></body></html>
